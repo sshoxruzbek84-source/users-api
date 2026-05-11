@@ -1,0 +1,17 @@
+body{
+    background-image: url(iiiiiiiiiiii.jpg);
+    background-size: 100%;
+    background-repeat: no-repeat;
+    height: 100vh;
+    text-align: center;
+    background-color: white;
+}
+li{
+    color: aliceblue;
+    list-style: none;
+    margin-bottom: 10px;
+    width: 90%;
+    border-radius: 10px;
+    background-color: rgba(0, 0, 0, 0.702);
+    
+}
